@@ -17,61 +17,7 @@ export interface DropdownMenuItem {
 
 // Data
 export const NaviItems: NaviItemType[] = [
-  {
-    name: "Our Company",
-    dropdownMenu: [
-      {
-        label: "About Us",
-        href: "/about-us",
-        icon: "PlaceholderIcon",
-      },
-      {
-        label: "Our History",
-        href: "/our-history",
-        icon: "PlaceholderIcon",
-      },
-      {
-        label: "Our Form",
-        href: "/our-form",
-        icon: "PlaceholderIcon",
-      },
-      {
-        label: "Our Infrastructure",
-        href: "/our-infrastructure",
-        icon: "PlaceholderIcon",
-      },
-      {
-        label: "Our Production Process",
-        href: "/our-production-process",
-        icon: "PlaceholderIcon",
-      },
-      {
-        label: "Our Catalogs",
-        href: "/our-catalogs",
-        icon: "PlaceholderIcon",
-      },
-    ],
-  },
-  {
-    name: " research and developement",
-    dropdownMenu: [
-      {
-        label: " Breeding",
-        href: "Breeding",
-        icon: "PlaceholderIcon",
-      },
-      {
-        label: " diversification",
-        href: "/diversification",
-        icon: "PlaceholderIcon",
-      },
-      {
-        label: " research team",
-        href: "/rearch-team",
-        icon: "PlaceholderIcon",
-      },
-    ],
-  },
+
   {
     name: "Our Products",
     dropdownMenu: [
@@ -81,36 +27,20 @@ export const NaviItems: NaviItemType[] = [
       },
       {
         label: "spray carnation",
-        href: "/spray-carnation",
+        href: "/spray-carnations",
       },
       {
-        label: "porthus",
-        href: "/porthus",
+        label: "gypsophila",
+        href: "/gypsophila",
       },
+      {
+        label:"orchids",
+        href:"/orchids"
+      }
     ],
   },
-  {
-    name:"our varieties",
-    href:"/our-varieties",
-  },{
-    name:"Blog",
-    href:"/blog",
-  },{
+ {
     name: "Contact Us",
-    dropdownMenu: [
-        {
-            label:"  our team",
-            href:"/our-team",
-        },{
-            label:" agents in the world",
-            href:"/agents-in-the-world",
-        },{
-            label:"our allies",
-            href:"/our-allies",
-        },{
-            label:"ethical code",
-            href:"/ethical-code",
-        }
-    ],
+    href:"/contact"
   }
 ];

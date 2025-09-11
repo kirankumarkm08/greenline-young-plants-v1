@@ -118,12 +118,12 @@ export default function WhoWeAre() {
           </div>
 
           {/* Bottom CTA */}
-          <div className="text-center mt-12">
+          {/* <div className="text-center mt-12">
             <div className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-green-600 to-emerald-600 text-white rounded-full font-medium hover:from-green-700 hover:to-emerald-700 transition-all cursor-pointer shadow-lg hover:shadow-xl">
               <span>Partner with Greenline Young Plants</span>
               <span className="text-lg">→</span>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

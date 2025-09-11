@@ -11,10 +11,9 @@ const page = () => {
     <div>
       <Hero />
       <ProductsSection />
-      <StatisticsSection />
       <WhyChooseUs />
-      <Infrastructure />
-      <WhoWeAre />=
+      {/* <Infrastructure /> */}
+      <WhoWeAre />
     </div>
   );
 };

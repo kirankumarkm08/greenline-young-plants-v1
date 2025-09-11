@@ -73,12 +73,12 @@ export default function WhyChooseUs() {
         </div>
 
         {/* Bottom CTA */}
-        <div className="text-center mt-12">
+        {/* <div className="text-center mt-12">
           <div className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-pink-600 to-rose-600 text-white rounded-full font-medium hover:from-pink-700 hover:to-rose-700 transition-all cursor-pointer">
             <span>Ready to Partner With Us?</span>
             <span className="text-lg">→</span>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   )
