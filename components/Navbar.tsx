@@ -33,7 +33,7 @@ export default function Navbar() {
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         {/* Logo */}
         <Link href="/" className="flex items-center space-x-2">
-  <Image src="/logo.png" alt="Logo" width={100} height={40} className="mix-blend-normal" />
+  <Image src="/logos/greenlineyoungplants-logo.png" alt="Logo" width={200} height={100} className="mix-blend-normal" />
 </Link>
 
 
@@ -80,8 +80,8 @@ export default function Navbar() {
             <div className="flex flex-col h-full">
               {/* Mobile Header */}
               <div className="flex items-center justify-between pb-4 border-b">
-                <div className="flex items-center space-x-2">
-                  <Image src="/logo.png" alt="Logo" width={80} height={32} className="mix-blend-normal" />
+                <div className="flex items-center space-x-2 justify-center">
+                <Image src="/logos/greenlineyoungplants-logo.png" alt="Logo" width={100} height={100} className=" mt-3 px-2 flex justify-center items-center" />
                 </div>
               </div>
 

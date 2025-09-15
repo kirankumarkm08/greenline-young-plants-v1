@@ -2,6 +2,7 @@
 
 import { Leaf, Facebook, Instagram, Linkedin, Youtube, Mail, Phone, MapPin } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image"
 export default function Footer() {
 
   return (
@@ -10,21 +11,8 @@ export default function Footer() {
         <div className="flex justify-between gap-8">
           {/* Company Info */}
           <div>
-            <div className="flex items-center jus mb-6">
-              <div className="flex items-center justify-center w-12 h-12 bg-green-600 rounded-full mr-3">
-                <div className="text-center">
-                  <Leaf className="h-6 w-6 text-white mx-auto mb-1" />
-                  <div className="text-white text-xs font-bold leading-none">
-                    <div>green</div>
-                    <div>line</div>
-                  </div>
-                </div>
-              </div>
-              <div>
-                <div className="text-lg font-bold">Greenline</div>
-                <div className="text-sm text-gray-400">Young Plants</div>
-              </div>
-            </div>
+          <Image src="/logos/greenlineyoungplants-logo.png" alt="Logo" width={200} height={100} className="" />
+
             <p className="text-gray-400 text-sm leading-relaxed mb-6">
               Your trusted partner for high-quality young plants and seedlings. Cultivating excellence in every leaf.
             </p>

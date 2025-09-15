@@ -12,7 +12,7 @@ export  const contacts=[
         name:"Manoj",
         designation:"production manager",
         phoneNo:6360574944,
-        photo:"",
+        photo:"/profiles/manoj.jpeg",
         mail:"manoj@greenlineyoungplants.in",
         
     }, {

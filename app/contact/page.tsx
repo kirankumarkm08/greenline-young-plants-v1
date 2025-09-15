@@ -45,7 +45,7 @@ const ContactPage = () => {
         {/* Contact Card */}
         <div className="flex justify-center items-center flex-col gap-5 mb-12">
           {contacts.map((contact) => (
-            <Card key={contact.id} className="w-[600px]  hover:shadow-xl transition-shadow duration-300 overflow-hidden flex flex-col">
+            <Card key={contact.id} className=" md:w-[600px]  hover:shadow-xl transition-shadow duration-300 overflow-hidden flex flex-col">
               <CardHeader className="bg-gradient-to-r from-green-600 to-green-700 text-white flex-shrink-0 p-8">
                 <CardTitle className="text-3xl font-bold capitalize text-center">
                   {contact.name}

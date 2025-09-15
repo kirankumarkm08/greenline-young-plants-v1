@@ -120,3 +120,35 @@
     @apply bg-background text-foreground;
   }
 }
+
+@layer utilities {
+  .animate-marquee {
+    animation: marquee 30s linear infinite;
+  }
+
+  .pause-marquee:hover {
+    animation-play-state: paused;
+  }
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  /* Responsive marquee speed */
+  @media (max-width: 768px) {
+    .animate-marquee {
+      animation: marquee 20s linear infinite;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .animate-marquee {
+      animation: marquee 15s linear infinite;
+    }
+  }
+}
