@@ -1,20 +1,28 @@
-'use client'
+'use client';
 
-import React from 'react'
-import { Card, CardContent } from '@/components/ui/card'
-import Image from 'next/image'
-import { useState } from 'react'
-import { Badge } from './ui/badge'
-import Link from 'next/link'
+import React, { useState } from 'react';
+import { Card, CardContent } from '@/components/ui/card';
+import Image from 'next/image';
+import { Badge } from './ui/badge';
+import Link from 'next/link';
 
+interface FlowerType {
+  id?: number;
+  name?: string;
+  title?: string;
+  imgUrl?: string;
+  image?: string;
+  hoveredImg?: string;
+  exlink?: string;
+  href?: string;
+}
 
-const FlowersCard = ({flower}:any) => {
-    const [hoveredCard, setHoveredCard] = useState<number | null>(null)
+const FlowersCard = ({ flower }: { flower: FlowerType }) => {
+  const [hoveredCard, setHoveredCard] = useState<number | null>(null);
+
   return (
-    
     <div>
-         <Card 
-              key={flower.id}
+         <Card
               className="group overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 bg-white dark:bg-gray-800 border-0"
               onMouseEnter={() => setHoveredCard(flower.id || 0)}
               onMouseLeave={() => setHoveredCard(null)}
@@ -23,8 +31,8 @@ const FlowersCard = ({flower}:any) => {
                 {/* Image with hover effect */}
                 <div className="relative w-full h-full">
                   <Image
-                    src={flower.image || "/placeholder.svg?height=300&width=400"}
-                    alt={flower.title || flower.name || "Product image"}
+                    src={hoveredCard === flower.id && flower.hoveredImg ? flower.hoveredImg : (flower.imgUrl || flower.image || "/placeholder.svg?height=300&width=400")}
+                    alt={flower.name || flower.title || "Product image"}
                     fill
                     className="object-cover transition-all duration-700 group-hover:scale-110"
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
@@ -47,12 +55,12 @@ const FlowersCard = ({flower}:any) => {
                 <div className="space-y-3">
                   {/* Variety Name */}
                   <h3 className="text-2xl capitalize font-bold text-gray-900 dark:text-white tracking-wide">
-                    {flower.title || flower.name}
+                    {flower.name || flower.title}
                   </h3>
                   
                   {/* Description */}
                   <p className="text-sm text-gray-600 dark:text-gray-400">
-                    {flower.description || "High-quality carnation variety with excellent stem strength and vibrant colors"}
+                    High-quality carnation variety with excellent stem strength and vibrant colors
                   </p>
 
                   {/* Features */}
@@ -69,7 +77,7 @@ const FlowersCard = ({flower}:any) => {
                   </div>
 
                   {/* Action Button */}
-                  <Link href={flower.href || flower.exlink || "#"} className="w-full mt-4 py-2 px-4 bg-gradient-to-r from-pink-500 to-pink-600 hover:from-pink-600 hover:to-pink-700 text-white font-medium rounded-lg transition-all duration-300 transform group-hover:scale-105">
+                  <Link href={flower.exlink || flower.href || "#"} className="block w-full mt-4 py-2 px-4 bg-gradient-to-r from-pink-500 to-pink-600 hover:from-pink-600 hover:to-pink-700 text-white font-medium rounded-lg transition-all duration-300 transform group-hover:scale-105 text-center">
                     View Details
                   </Link>
                 </div>
