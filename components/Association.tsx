@@ -1,5 +1,8 @@
+"use client"
+
 import React from 'react'
 import Image from 'next/image'
+import { motion } from 'framer-motion'
 
 const Associations = () => {
    const associations = [
@@ -33,14 +36,26 @@ const Associations = () => {
   return (
     <section className="py-16 bg-gray-50">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-12"
+        >
           <h2 className="text-3xl font-light text-gray-900 mb-4">Our Associations</h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             Trusted partnerships with leading horticultural organizations worldwide
           </p>
-        </div>
+        </motion.div>
 
-        <div className="overflow-hidden">
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.8 }}
+          className="overflow-hidden"
+        >
           <div className="flex animate-marquee hover:pause-marquee">
             {/* First set of logos */}
             {associations.map((association) => (
@@ -74,7 +89,7 @@ const Associations = () => {
               </div>
             ))}
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   )

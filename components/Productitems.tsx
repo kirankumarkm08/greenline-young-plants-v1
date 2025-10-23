@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import { ArrowRight } from "lucide-react"
 import Link from "next/link"
 import FlowersCard from "./FlowersCard"
+import { motion } from "framer-motion"
 const products = [
   {
     title: "Carnation",
@@ -23,14 +24,14 @@ const products = [
   {
     title: "Gypsophila",
     description: "Delicate gypsophila plants, ideal for filler flowers and elegant arrangements.",
-    image: "/placeholder.svg?height=300&width=400",
+    image: "/gypsophila.jpg",
     category: "Flowers",
     href: "/gypsophila",
   },
   {
     title: "Orchids",
     description: "Exotic orchid varieties for premium floriculture and specialized growing.",
-    image: "/placeholder.svg?height=300&width=400",
+    image: "/orchids.jpg",
     category: "Flowers",
     href: "/orchids",
   },
@@ -40,16 +41,30 @@ export default function ProductsSection() {
   return (
     <section className="py-16 bg-white">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-12"
+        >
           <h2 className="text-3xl font-light text-gray-900 mb-4">Our Products</h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             From vegetables to ornamentals, we provide high-quality young plants for every growing need.
           </p>
-        </div>
+        </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
           {products.map((product, index) => (
-            <FlowersCard key={product.href} flower={product}/>
+            <motion.div
+              key={product.href}
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+            >
+              <FlowersCard flower={product}/>
+            </motion.div>
           ))}
         </div>
 

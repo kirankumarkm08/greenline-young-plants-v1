@@ -18,7 +18,7 @@ const OrchidsPage = () => {
             Discover our exquisite orchid varieties, featuring premium Sonia Red and Sonia White.
             Perfect for select cut flower operations with exceptional beauty and longevity.
           </p>
-          <div className="flex justify-center gap-3 mt-6">
+          {/* <div className="flex justify-center gap-3 mt-6">
             <Badge variant="secondary" className="px-4 py-2 text-sm">
               Select Cut Flowers
             </Badge>
@@ -28,7 +28,7 @@ const OrchidsPage = () => {
             <Badge variant="secondary" className="px-4 py-2 text-sm">
               Exotic Beauty
             </Badge>
-          </div>
+          </div> */}
         </div>
 
         {/* Orchids Gallery Grid */}

@@ -18,7 +18,7 @@ export default function SprayCarnationsPage() {
             Discover our exquisite spray carnation varieties, featuring multiple blooms per stem.
             Ideal for bouquets, arrangements, and commercial production with exceptional yield and quality.
           </p>
-          <div className="flex justify-center gap-3 mt-6">
+          {/* <div className="flex justify-center gap-3 mt-6">
             <Badge variant="secondary" className="px-4 py-2 text-sm">
               Multiple Blooms
             </Badge>
@@ -28,7 +28,7 @@ export default function SprayCarnationsPage() {
             <Badge variant="secondary" className="px-4 py-2 text-sm">
               Premium Quality
             </Badge>
-          </div>
+          </div> */}
         </div>
 
         {/* Spray Carnation Gallery Grid */}

@@ -20,7 +20,7 @@ const CarnationPage = () => {
             Explore our premium carnation varieties, carefully cultivated for exceptional quality, 
             vibrant colors, and long-lasting blooms. Perfect for commercial growers and florists.
           </p>
-          <div className="flex justify-center gap-3 mt-6">
+          {/* <div className="flex justify-center gap-1 mt-6">
             <Badge variant="secondary" className="px-4 py-2 text-sm">
               Premium Quality
             </Badge>
@@ -30,7 +30,7 @@ const CarnationPage = () => {
             <Badge variant="secondary" className="px-4 py-2 text-sm">
               Long Vase Life
             </Badge>
-          </div>
+          </div> */}
         </div>
 
         {/* Carnation Gallery Grid */}

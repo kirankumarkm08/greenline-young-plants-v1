@@ -1,4 +1,7 @@
+"use client"
+
 import { Check, Leaf, Users, Clock, Award, Heart } from "lucide-react"
+import { motion } from "framer-motion"
 
 export default function WhyChooseUs() {
   const benefits = [
@@ -33,7 +36,13 @@ export default function WhyChooseUs() {
     <section className="py-16 ">
       <div className="container mx-auto px-4 md:px-6">
         {/* Section Header */}
-        <div className="text-center mb-12">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-12"
+        >
           <div className="inline-flex items-center gap-2 mb-4">
             <span className="text-2xl">🤝</span>
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900">Why Choose Us</h2>
@@ -41,15 +50,19 @@ export default function WhyChooseUs() {
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             Discover what makes us the trusted partner for carnation growers worldwide
           </p>
-        </div>
+        </motion.div>
 
         {/* Benefits Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {benefits.map((benefit, index) => {
             const IconComponent = benefit.icon
             return (
-              <div
+              <motion.div
                 key={index}
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="group bg-white rounded-xl p-6 shadow-sm hover:shadow-lg transition-all duration-300 border border-gray-100 hover:border-rose-200"
               >
                 {/* Icon and Checkmark */}
@@ -67,7 +80,7 @@ export default function WhyChooseUs() {
                   {benefit.title}
                 </h3>
                 <p className="text-gray-600 leading-relaxed">{benefit.description}</p>
-              </div>
+              </motion.div>
             )
           })}
         </div>

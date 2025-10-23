@@ -86,11 +86,11 @@ export default function Navbar() {
               </div>
 
               {/* Mobile Navigation */}
-              <nav className="flex flex-col space-y-2 py-6">
+              <nav className="flex flex-col space-y-2 ">
                 {NaviItems.map((item) => (
                   <div key={item.name}>
                     {item.dropdownMenu ? (
-                      <div className="space-y-1">
+                      <div className="space-y-1 ">
                         <p className="text-lg font-medium text-gray-700 dark:text-gray-300 capitalize px-2 py-1">
                           {item.name}
                         </p>
@@ -99,7 +99,7 @@ export default function Navbar() {
                             <SheetClose asChild key={subItem.href}>
                               <Link
                                 href={subItem.href}
-                                className="block text-base text-gray-600 hover:text-green-600 dark:text-gray-400 dark:hover:text-green-400 transition-colors capitalize px-2 py-1"
+                                className="block border-b text-base text-gray-600 hover:text-green-600 dark:text-gray-400 dark:hover:text-green-400 transition-colors capitalize px-2 py-1"
                               >
                                 {subItem.label}
                               </Link>

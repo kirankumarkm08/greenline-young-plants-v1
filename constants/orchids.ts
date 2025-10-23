@@ -2,15 +2,15 @@ export const orchids = [
   {
     id: 1,
     name: "SONIA RED",
-    imgUrl: "/orchids/SONIA-RED.jpg",
-    hoveredImg: "/orchids/SONIA-RED-HOV.jpg",
+    imgUrl: "/sonia-red.jpg",
+    hoveredImg: "/sonia-red.jpg",
     exlink: "https://catalog.sbtalee.com/producto/sonia-red/"
   },
   {
     id: 2,
     name: "SONIA WHITE",
-    imgUrl: "/orchids/SONIA-WHITE.jpg",
-    hoveredImg: "/orchids/SONIA-WHITE-HOV.jpg",
+    imgUrl: "/sonia-white.jpg",
+    hoveredImg: "/sonia-white.jpg",
     exlink: "https://catalog.sbtalee.com/producto/sonia-white/"
   }
 ]

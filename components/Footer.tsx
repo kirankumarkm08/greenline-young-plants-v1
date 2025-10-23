@@ -8,7 +8,7 @@ export default function Footer() {
   return (
     <footer className="bg-gray-900 text-white">
       <div className="container mx-auto px-4 py-12">
-        <div className="flex justify-between gap-8">
+        <div className="md:flex justify-between gap-8">
           {/* Company Info */}
           <div>
           <Image src="/logos/greenlineyoungplants-logo.png" alt="Logo" width={200} height={100} className="" />
