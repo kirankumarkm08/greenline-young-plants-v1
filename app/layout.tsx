@@ -38,7 +38,10 @@ export const metadata: Metadata = {
     "flower seedlings",
     "ornamental plants",
     "professional growers",
-    "greenhouse plants"
+    "greenhouse plants",
+    "kolagondanahalli",
+    "kanakapura",
+    "maralavadi",
   ],
   authors: [{ name: "GreenLine Young Plants" }],
   creator: "GreenLine Young Plants",
