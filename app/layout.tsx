@@ -16,23 +16,29 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GreenLine Young Plants | Premium Young Plants & Seedlings Supplier",
-  description: "Leading supplier of high-quality young plants, seedlings, and plant starters. Browse our extensive selection of vegetables, flowers, herbs, and ornamental plants for professional growers and nurseries.",
+  title: "Greenline Young Plants - Wholesale Trader from Bengaluru, India | Carnation, Poinsettia, Gypsophila, Mandevilla Plants",
+  description: "Greenline Young Plants, Bengaluru, Karnataka - Established in 2019, we are Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees",
   keywords: [
+    "Greenline Young Plants",
+    "Bengaluru",
+    "Karnataka",
+    "Carnation Young Plant",
+    "Poinsettia Flowering Plant",
+    "Gypsophila Young Plant",
+    "Mandevilla Flower Plant",
+    "Dianthus Barbatus Young plant",
+    "Fresh Flowers",
+    "Plants & Trees",
+    "Wholesale Trader",
     "young plants",
     "seedlings",
     "plant starters",
     "nursery supplier",
     "wholesale plants",
-    "vegetable plants",
     "flower seedlings",
-    "herb plants",
     "ornamental plants",
     "professional growers",
-    "plant propagation",
-    "greenhouse plants",
-    "bedding plants",
-    "plug plants"
+    "greenhouse plants"
   ],
   authors: [{ name: "GreenLine Young Plants" }],
   creator: "GreenLine Young Plants",
@@ -52,14 +58,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://greenlineyoungplants.in",
-    title: "GreenLine Young Plants | Premium Young Plants & Seedlings Supplier",
-    description: "Leading supplier of high-quality young plants, seedlings, and plant starters for professional growers and nurseries.",
-    siteName: "GreenLine Young Plants",
+    title: "Greenline Young Plants - Wholesale Trader from Bengaluru, India",
+    description: "Greenline Young Plants, Bengaluru, Karnataka - Established in 2019, we are Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees",
+    siteName: "Greenline Young Plants",
   },
   twitter: {
     card: "summary_large_image",
-    title: "GreenLine Young Plants | Premium Young Plants & Seedlings Supplier",
-    description: "Leading supplier of high-quality young plants, seedlings, and plant starters for professional growers and nurseries.",
+    title: "Greenline Young Plants - Wholesale Trader from Bengaluru, India",
+    description: "Greenline Young Plants, Bengaluru, Karnataka - Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees",
   },
   verification: {
     google: "your-google-verification-code-here",
@@ -74,10 +80,17 @@ export default function RootLayout({
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'GreenLine Young Plants',
+    name: 'Greenline Young Plants',
     url: 'https://greenlineyoungplants.in',
     logo: 'https://greenlineyoungplants.in/logo.png',
-    description: 'Leading supplier of high-quality young plants, seedlings, and plant starters for professional growers and nurseries.',
+    description: 'Greenline Young Plants, Bengaluru, Karnataka - Established in 2019, we are Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees',
+    foundingDate: '2019',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Bengaluru',
+      addressRegion: 'Karnataka',
+      addressCountry: 'IN'
+    },
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'Customer Service',
