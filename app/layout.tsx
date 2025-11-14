@@ -16,8 +16,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Greenline Young Plants - Wholesale Trader from Bengaluru, India | Carnation, Poinsettia, Gypsophila, Mandevilla Plants",
-  description: "Greenline Young Plants, Bengaluru, Karnataka - Established in 2019, we are Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees",
+  title:
+    "Greenline Young Plants - Wholesale Trader from Bengaluru, India | Carnation, Poinsettia, Gypsophila, Mandevilla Plants",
+  description:
+    "Greenline Young Plants, Bengaluru, Karnataka - Established in 2019, we are Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees",
   keywords: [
     "Greenline Young Plants",
     "Bengaluru",
@@ -62,16 +64,18 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://greenlineyoungplants.in",
     title: "Greenline Young Plants - Wholesale Trader from Bengaluru, India",
-    description: "Greenline Young Plants, Bengaluru, Karnataka - Established in 2019, we are Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees",
+    description:
+      "Greenline Young Plants, Bengaluru, Karnataka - Established in 2019, we are Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees",
     siteName: "Greenline Young Plants",
   },
   twitter: {
     card: "summary_large_image",
     title: "Greenline Young Plants - Wholesale Trader from Bengaluru, India",
-    description: "Greenline Young Plants, Bengaluru, Karnataka - Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees",
+    description:
+      "Greenline Young Plants, Bengaluru, Karnataka - Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees",
   },
   verification: {
-    google: "your-google-verification-code-here",
+    google: "google86d8cace4dc148cc.html",
   },
 };
 
@@ -81,32 +85,33 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'Greenline Young Plants',
-    url: 'https://greenlineyoungplants.in',
-    logo: 'https://greenlineyoungplants.in/logo.png',
-    description: 'Greenline Young Plants, Bengaluru, Karnataka - Established in 2019, we are Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees',
-    foundingDate: '2019',
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Greenline Young Plants",
+    url: "https://greenlineyoungplants.in",
+    logo: "https://greenlineyoungplants.in/logo.png",
+    description:
+      "Greenline Young Plants, Bengaluru, Karnataka - Established in 2019, we are Wholesale Trader of Carnation Young Plant, Poinsettia Flowering Plant, Gypsophila Young Plant, Mandevilla Flower Plant and Fresh Flowers, Plants & Trees",
+    foundingDate: "2019",
     address: {
-      '@type': 'PostalAddress',
-      addressLocality: 'Bengaluru',
-      addressRegion: 'Karnataka',
-      addressCountry: 'IN'
+      "@type": "PostalAddress",
+      addressLocality: "Bengaluru",
+      addressRegion: "Karnataka",
+      addressCountry: "IN",
     },
     contactPoint: {
-      '@type': 'ContactPoint',
-      contactType: 'Customer Service',
-      availableLanguage: ['en', 'hi']
+      "@type": "ContactPoint",
+      contactType: "Customer Service",
+      availableLanguage: ["en", "hi"],
     },
     sameAs: [
       // Add your social media URLs here
     ],
     aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.8',
-      reviewCount: '150'
-    }
+      "@type": "AggregateRating",
+      ratingValue: "4.8",
+      reviewCount: "150",
+    },
   };
 
   return (
