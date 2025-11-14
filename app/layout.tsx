@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     "greenhouse plants",
     "kolagondanahalli",
     "kanakapura",
-    "maralavadi",
+    "maralawadi",
   ],
   authors: [{ name: "GreenLine Young Plants" }],
   creator: "GreenLine Young Plants",
