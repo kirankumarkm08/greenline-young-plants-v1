@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 export interface NaviItemType {
   name: string;
   dropdownMenu?: DropdownMenuItem[];
-   href?: string; // Added href to NaviItem for consistency
+  href?: string; // Added href to NaviItem for consistency
 }
 
 export interface DropdownMenuItem {
@@ -17,7 +17,6 @@ export interface DropdownMenuItem {
 
 // Data
 export const NaviItems: NaviItemType[] = [
-
   {
     name: "Our Products",
     dropdownMenu: [
@@ -34,13 +33,17 @@ export const NaviItems: NaviItemType[] = [
         href: "/gypsophila",
       },
       {
-        label:"orchids",
-        href:"/orchids"
-      }
+        label: "orchids",
+        href: "/orchids",
+      },
+      {
+        label: "Punky Ball",
+        href: "/punky-ball",
+      },
     ],
   },
- {
+  {
     name: "Contact Us",
-    href:"/contact"
-  }
+    href: "/contact",
+  },
 ];

@@ -1,41 +1,53 @@
-"use client"
+"use client";
 
-import { Card, CardContent } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
-import { ArrowRight } from "lucide-react"
-import Link from "next/link"
-import FlowersCard from "./FlowersCard"
-import { motion } from "framer-motion"
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { ArrowRight } from "lucide-react";
+import Link from "next/link";
+import FlowersCard from "./FlowersCard";
+import { motion } from "framer-motion";
 const products = [
   {
     title: "Carnation",
-    description: "Premium quality carnation young plants with vibrant colors and long-lasting blooms.",
+    description:
+      "Premium quality carnation young plants with vibrant colors and long-lasting blooms.",
     image: "/carnation/AISHA.jpg",
     category: "Flowers",
     href: "/carnation",
   },
   {
     title: "Spray Carnation",
-    description: "Multi-bloom spray carnations perfect for bouquets and commercial production.",
+    description:
+      "Multi-bloom spray carnations perfect for bouquets and commercial production.",
     image: "/carnation/CHIARA.jpg",
     category: "Flowers",
     href: "/spray-carnations",
   },
   {
     title: "Gypsophila",
-    description: "Delicate gypsophila plants, ideal for filler flowers and elegant arrangements.",
+    description:
+      "Delicate gypsophila plants, ideal for filler flowers and elegant arrangements.",
     image: "/gypsophila.jpg",
     category: "Flowers",
     href: "/gypsophila",
   },
   {
     title: "Orchids",
-    description: "Exotic orchid varieties for premium floriculture and specialized growing.",
+    description:
+      "Exotic orchid varieties for premium floriculture and specialized growing.",
     image: "/orchids.jpg",
     category: "Flowers",
     href: "/orchids",
   },
-]
+  {
+    title: "Funky Ball",
+    description:
+      "Green Ball ®Punky is a youthful and rebellious variety. Its disheveled spikes give it an irresistible energy for those who want to take a walk on the wild side. This variety knows no limits and has a higher productivity than others on the market.",
+    image: "/funky/img-PunkyBallPP.jpg",
+    category: "Flowers",
+    href: "/funky-ball",
+  },
+];
 
 export default function ProductsSection() {
   return (
@@ -48,9 +60,12 @@ export default function ProductsSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <h2 className="text-3xl font-light text-gray-900 mb-4">Our Products</h2>
+          <h2 className="text-3xl font-light text-gray-900 mb-4">
+            Our Products
+          </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            From vegetables to ornamentals, we provide high-quality young plants for every growing need.
+            From vegetables to ornamentals, we provide high-quality young plants
+            for every growing need.
           </p>
         </motion.div>
 
@@ -63,7 +78,7 @@ export default function ProductsSection() {
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
-              <FlowersCard flower={product}/>
+              <FlowersCard flower={product} />
             </motion.div>
           ))}
         </div>
@@ -76,5 +91,5 @@ export default function ProductsSection() {
         </div> */}
       </div>
     </section>
-  )
+  );
 }
