@@ -1,7 +1,7 @@
-export const funkyball = [
+export const punkyBall = [
   {
     id: 1,
-    name: " FUNKY BALL",
+    name: "  PUNKY  BALL",
     imgUrl: "/funky/img-PunkyBallPP.jpg",
     hoveredImg: "/funky/img-PunkyBallPM.jpg",
     exlink: "https://www.ballsb.com/en/product/punky-ball-en",

@@ -4,7 +4,7 @@ import React from "react";
 import { orchids } from "@/constants/orchids";
 import { Badge } from "@/components/ui/badge";
 import FlowersCard from "@/components/FlowersCard";
-import { funkyball } from "@/constants/funkyball";
+import { punkyBall } from "@/constants/funkyball";
 
 const punkyballPage = () => {
   return (
@@ -33,7 +33,7 @@ const punkyballPage = () => {
 
         {/* Orchids Gallery Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {funkyball.map((flower) => (
+          {punkyBall.map((flower) => (
             <FlowersCard key={flower.id} flower={flower} />
           ))}
         </div>
