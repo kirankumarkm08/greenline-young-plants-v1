@@ -45,7 +45,7 @@ const products = [
       "Green Ball ®Punky is a youthful and rebellious variety. Its disheveled spikes give it an irresistible energy for those who want to take a walk on the wild side. This variety knows no limits and has a higher productivity than others on the market.",
     image: "/funky/img-PunkyBallPP.jpg",
     category: "Flowers",
-    href: "/funky-ball",
+    href: "/punky-ball",
   },
 ];
 
