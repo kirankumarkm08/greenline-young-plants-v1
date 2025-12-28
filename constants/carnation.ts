@@ -4,43 +4,104 @@ export const carnation = [
     name: "AISHA",
     imgUrl: "/carnation/AISHA.jpg",
     hoveredImg: "/carnation/AISHA-HOV.jpg",
-    exlink:"https://catalog.sbtalee.com/producto/aisha/"
+    exlink: "https://catalog.sbtalee.com/producto/aisha/",
   },
   {
     id: 2,
     name: "FIGARO",
     imgUrl: "/carnation/FIGARO.jpg",
     hoveredImg: "/carnation/FIGARO-HOV.jpg",
-    exlink:"https://catalog.sbtalee.com/producto/figaro/"
+    exlink: "https://catalog.sbtalee.com/producto/figaro/",
   },
   {
     id: 3,
     name: "GOBI",
     imgUrl: "/carnation/GOBI.jpg",
     hoveredImg: "/carnation/GOBI-HOV.jpg",
-    exlink:"https://catalog.sbtalee.com/producto/gobi/"
+    exlink: "https://catalog.sbtalee.com/producto/gobi/",
   },
   {
     id: 4,
     name: "NEPTUNE",
     imgUrl: "/carnation/NEPTUNE.jpg",
     hoveredImg: "/carnation/NEPTUNE-HOV.jpg",
-    exlink:"https://catalog.sbtalee.com/producto/neptune/"
+    exlink: "https://catalog.sbtalee.com/producto/neptune/",
   },
   {
     id: 5,
     name: "SASSICAIA",
     imgUrl: "/carnation/SASSICAIA.jpg",
     hoveredImg: "/carnation/SASSICAIA-HOV.jpg",
-    exlink:"https://catalog.sbtalee.com/producto/sassicaia/"
+    exlink: "https://catalog.sbtalee.com/producto/sassicaia/",
   },
   {
     id: 6,
     name: "SHERKAN",
     imgUrl: "/carnation/SHERKAN.jpg",
     hoveredImg: "/carnation/SHERKAN-HOV.jpg",
-    exlink:"https://catalog.sbtalee.com/producto/sherkan/"
+    exlink: "https://catalog.sbtalee.com/producto/sherkan/",
   },
- 
-]
-
+  {
+    id: 7,
+    name: "BIZET",
+    imgUrl: "/carnation/carnation-varieties.png",
+    hoveredImg: "/carnation/carnation-varieties.png",
+    exlink: "https://catalog.sbtalee.com/producto/bizet/",
+  },
+  {
+    id: 8,
+    name: "COMMEDIA",
+    imgUrl: "/carnation/carnation-varieties.png",
+    hoveredImg: "/carnation/carnation-varieties.png",
+    exlink: "https://catalog.sbtalee.com/producto/commedia/",
+  },
+  {
+    id: 9,
+    name: "JUNGLE",
+    imgUrl: "/carnation/carnation-varieties.png",
+    hoveredImg: "/carnation/carnation-varieties.png",
+    exlink: "https://catalog.sbtalee.com/producto/jungle/",
+  },
+  {
+    id: 10,
+    name: "DIAMANTE",
+    imgUrl: "/carnation/carnation-varieties.png",
+    hoveredImg: "/carnation/carnation-varieties.png",
+    exlink: "https://catalog.sbtalee.com/producto/diamante/",
+  },
+  {
+    id: 11,
+    name: "MARTE",
+    imgUrl: "/carnation/carnation-varieties.png",
+    hoveredImg: "/carnation/carnation-varieties.png",
+    exlink: "https://catalog.sbtalee.com/producto/marte/",
+  },
+  {
+    id: 12,
+    name: "KAORI",
+    imgUrl: "/carnation/carnation-varieties.png",
+    hoveredImg: "/carnation/carnation-varieties.png",
+    exlink: "https://catalog.sbtalee.com/producto/kaori/",
+  },
+  {
+    id: 13,
+    name: "EPIC",
+    imgUrl: "/carnation/carnation-varieties.png",
+    hoveredImg: "/carnation/carnation-varieties.png",
+    exlink: "https://catalog.sbtalee.com/producto/epic/",
+  },
+  {
+    id: 14,
+    name: "INTI",
+    imgUrl: "/carnation/carnation-varieties.png",
+    hoveredImg: "/carnation/carnation-varieties.png",
+    exlink: "https://catalog.sbtalee.com/producto/inti/",
+  },
+  {
+    id: 15,
+    name: "RAY",
+    imgUrl: "/carnation/carnation-varieties.png",
+    hoveredImg: "/carnation/carnation-varieties.png",
+    exlink: "https://catalog.sbtalee.com/producto/ray/",
+  },
+];
