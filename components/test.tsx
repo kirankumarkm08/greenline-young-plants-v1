@@ -1,7 +1,7 @@
 import React from "react";
 
 const test = () => {
-  return <div>test</div>;
+  return <div>hello</div>;
 };
 
 export default test;
