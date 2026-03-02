@@ -16,15 +16,7 @@ export const contacts = [
   //   // mail: "gireesha@greenlineyoungplants.in",
   //   location: "Kodaikanal",
   // },
-  {
-    id: 2,
-    name: "S kathirvelan",
-    designation: "marketing And sales",
-    phoneNo: 9788406725,
-    photo: "/profiles/kathirvelan.jpeg",
-    mail: "kathirvelan@greenlineyoungplants.in",
-    location: "Kodaikanal",
-  },
+ 
 
   {
     id: 3,
@@ -52,7 +44,16 @@ export const contacts = [
     photo: "/profiles/sachin.jpeg",
     mail: "sachin@greenlineyoungplants.in",
     location: "Maharashtra",
-  }
+  },
+  {
+    id: 6,
+    name: "S kathirvelan",
+    designation: "marketing executive",
+    phoneNo: 9788406725,
+    photo: "/profiles/kathirvelan.jpeg",
+    mail: "kathirvelan@greenlineyoungplants.in",
+    location: "Kodaikanal",
+  },
   // {
   //     id:4,
   //     name:"Prerana thorat",
