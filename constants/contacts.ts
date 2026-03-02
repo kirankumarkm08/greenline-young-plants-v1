@@ -50,7 +50,7 @@ export const contacts = [
     designation: "marketing Executive",
     phoneNo: 9764148966,
     photo: "/profiles/sachin.jpeg",
-    mail: "gireesha@greenlineyoungplants.in",
+    mail: "sachin@greenlineyoungplants.in",
     location: "Maharashtra",
   }
   // {
