@@ -9,7 +9,7 @@ export const gypsophilla=[
     // },
     {
         id: 2,
-        name: "polar bear",
+        name: "polar bear ,",
         imgUrl: "/gypsophilla/PolarBear.jpg",
         hoveredImg: "/gypsophilla/PolarBear-HOV.jpg",
         exlink:"https://ballsb.com/en/variety/polar-bear-y-alba-en"
