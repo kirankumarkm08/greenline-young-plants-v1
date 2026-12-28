@@ -28,13 +28,13 @@ export const spraycarnations: FlowerType[] = [
       hoveredImg: "/carnation/BAMBOO-HOV.jpg",
       exlink:"https://catalog.sbtalee.com/producto/bamboo/"
     },
-    {
-      id: 4,
-      name: "CHIARA",
-      imgUrl: "/carnation/CHIARA.jpg",
-      hoveredImg: "/carnation/CHIARA-HOV.jpg",
-      exlink:"https://catalog.sbtalee.com/producto/chiara/"
-    },
+    // {
+    //   id: 4,
+    //   name: "CHIARA",
+    //   imgUrl: "/carnation/CHIARA.jpg",
+    //   hoveredImg: "/carnation/CHIARA-HOV.jpg",
+    //   exlink:"https://catalog.sbtalee.com/producto/chiara/"
+    // },
     {
       id: 5,
       name: "FIERO",
@@ -69,5 +69,47 @@ export const spraycarnations: FlowerType[] = [
       imgUrl: "/carnation/VESPA.jpg",
       hoveredImg: "/carnation/VESPA-HOV.jpg",
       exlink:"https://catalog.sbtalee.com/producto/vespa/"
+    },
+    {
+      id: 10,
+      name: "CUINE PINK",
+      imgUrl: "/carnation/CUINE-PINK.jpg",
+      hoveredImg: "/carnation/CUINE-PINK.jpg",
+      exlink:"https://catalog.sbtalee.com/producto/cuine-pink/"
+    },
+    {
+      id: 11,
+      name: "GIANNA",
+      imgUrl: "/carnation/GIANNA.jpg",
+      hoveredImg: "/carnation/GIANNA.jpg",
+      exlink:"https://catalog.sbtalee.com/producto/gianna/"
+    },
+    {
+      id: 12,
+      name: "BATIK",
+      imgUrl: "/carnation/BATIK.jpg",
+      hoveredImg: "/carnation/BATIK.jpg",
+      exlink:"https://catalog.sbtalee.com/producto/batik/"
+    },
+    {
+      id: 13,
+      name: "JACARANDA",
+      imgUrl: "/carnation/JACARANDA.jpg",
+      hoveredImg: "/carnation/JACARANDA.jpg",
+      exlink:"https://catalog.sbtalee.com/producto/jacaranda/"
+    },
+    {
+      id: 14,
+      name: "NENUFAR",
+      imgUrl: "/carnation/NENUFAR.jpg",
+      hoveredImg: "/carnation/NENUFAR.jpg",
+      exlink:"https://catalog.sbtalee.com/producto/nenufar/"
+    },
+    {
+      id: 15,
+      name: "SAULT",
+      imgUrl: "/carnation/SAULT.jpg",
+      hoveredImg: "/carnation/SAULT.jpg",
+      exlink:"https://catalog.sbtalee.com/producto/sault/"
     }
    ]
